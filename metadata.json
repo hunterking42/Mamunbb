@@ -1,0 +1,6 @@
+{
+  "name": "ShadowChat Offline",
+  "description": "An offline encrypted messenger that allows fully offline chats, file sharing, and voice calling without internet using peer-to-peer connectivity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
